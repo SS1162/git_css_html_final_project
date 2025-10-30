@@ -1,0 +1,29 @@
+.body{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 0.5rem;
+    column-gap:0.5rem ;
+    margin-bottom: 2%;
+}
+.img_div{
+transition: all 1s ;
+}
+.img_div:hover
+{
+    transform: scale(120%,120%); 
+}
+@media only screen and (max-width:1200px)
+{
+    .body{
+
+        grid-template-columns: 1fr 1fr ;
+        
+    }
+}
+@media only screen and (max-width:768px)
+{
+    .body{
+
+        grid-template-columns: 1fr  ;
+    } 
+}

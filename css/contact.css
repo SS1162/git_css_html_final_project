@@ -1,0 +1,109 @@
+.text_contact{
+    font-size: 1.5rem;
+    padding-top: 1%; 
+    padding-bottom: 3%;
+    padding-top: 2;
+   list-style: inside;
+    padding-right: 3%;
+}
+.body_help{
+    width: 100%;
+    min-height: 100%;
+   
+}
+.bellow{
+    display: flex;
+    width: 100%;
+    margin-bottom: 4%;
+    align-items: center;
+    justify-content: center;
+    
+}
+.right{
+width: 20%;
+
+height: 100%;
+}
+
+.left{
+    width: 70%;
+     display: flex; 
+     flex-direction: column;
+     justify-content: center;
+
+}
+td{
+    text-align: center;
+    font-size: 1.5rem;
+    width:5%; 
+    border: solid 2px  rgb(134, 117, 93);
+    padding-bottom:2% ;
+    padding-top:2%;
+    background-color: rgb(255, 234, 143);
+    border-radius: 10px;
+
+}
+.td_title{
+    background-color:   rgb(151, 211, 211);
+}
+input{
+    width: 90%;
+   background-color:rgb(151, 211, 211) ;
+   font-size: 1.5rem;
+   border: solid 2px  rgb(134, 117, 93);
+}
+select {
+    width: 90%;
+   background-color:rgb(151, 211, 211);
+   font-size: 1.5rem;
+   border: solid 2px  rgb(134, 117, 93);
+}
+textarea{
+    width: 90%;
+    background-color:rgb(151, 211, 211);
+    font-size: 1.5rem; 
+    border: solid 2px  rgb(134, 117, 93);
+}
+button{
+    width: 49%;
+    background-color:rgb(151, 211, 211);
+    font-size: 1.5rem; 
+    border: solid 2px  rgb(134, 117, 93);
+    border-radius: 20px;
+margin-top: 2%;
+
+   
+}
+button:hover
+{
+    background-color: rgb(134, 117, 93);
+    color:rgb(177, 245, 245) ;
+    
+}
+.img_phone_img{
+   height: 100%;
+}
+@media only screen and (max-width:1200px)
+{
+    .right{
+        display: none;
+    }
+    
+.left{
+    width: 90%;
+}
+.bellow{
+    margin-bottom: 8%; 
+}
+}
+ @media only screen and (max-width:768px)
+{
+    .bellow{
+        margin-bottom: 12%; 
+    }
+} 
+
+option:hover
+{
+    background-color: rgb(255, 234, 143);
+}
